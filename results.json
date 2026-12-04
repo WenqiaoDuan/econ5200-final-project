@@ -1,0 +1,16 @@
+{
+ "question": "Should homebuyers pay more for homes in higher-scoring school districts in Massachusetts?",
+ "design": "Geographic RD",
+ "estimand": "Local effect at school district boundaries",
+ "estimate": 246188.12893249933,
+ "se": 19596.308792841268,
+ "ci_lower": 188281.57436696673,
+ "ci_upper": 298828.44990087906,
+ "n": 38234,
+ "unit": "USD per property",
+ "baseline": 1045921.6187483905,
+ "housing_size_benchmark": 191964.75359850508,
+ "reference_property_value": 1000000,
+ "decision_threshold": 0.05,
+ "bandwidth": 1500
+}
